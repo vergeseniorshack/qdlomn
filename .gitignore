@@ -1,0 +1,14 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+/target
+.env
+.venv
+portfolio_state.json
+/model/
+__pycache__/
+*.pyc
+CHANGELOG.gen
+.envrc
+tmp/
+
+# local backtest data (pulled from prod, not versioned)
+scripts/model/

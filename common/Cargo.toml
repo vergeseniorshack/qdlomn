@@ -1,0 +1,28 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+[package]
+name = "polymarket-common"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tokio.workspace = true
+reqwest.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+strum.workspace = true
+chrono.workspace = true
+tracing.workspace = true
+anyhow.workspace = true
+sqlx.workspace = true
+dotenvy.workspace = true
+confique.workspace = true
+metrics.workspace = true
+metrics-exporter-prometheus.workspace = true
+metrics-process.workspace = true
+tokio-metrics.workspace = true
+futures-util.workspace = true
+tracing-subscriber.workspace = true
+rustls.workspace = true
+
+[dev-dependencies]
+tokio = { workspace = true, features = ["test-util"] }

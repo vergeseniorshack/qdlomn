@@ -1,0 +1,29 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+[package]
+name = "copy-trading-bot"
+version = "0.8.0"
+edition = "2024"
+
+[[bin]]
+name = "copy-trading-bot"
+path = "src/main.rs"
+
+[dependencies]
+polymarket-common.workspace = true
+
+tokio.workspace = true
+reqwest.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+strum.workspace = true
+chrono.workspace = true
+tracing.workspace = true
+anyhow.workspace = true
+sqlx.workspace = true
+confique.workspace = true
+metrics.workspace = true
+metrics-exporter-prometheus.workspace = true
+metrics-process.workspace = true
+tokio-metrics = { workspace = true, features = ["rt"] }
+futures-util.workspace = true
+mimalloc.workspace = true
